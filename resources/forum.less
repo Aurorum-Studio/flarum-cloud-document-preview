@@ -1,0 +1,31 @@
+a.AurorumDocumentPreview-source { display: none; }
+.AurorumDocumentPreview-card {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 6px 0;
+  padding: 8px 10px;
+  border: 1px solid var(--control-bg);
+  border-radius: 7px;
+  background: var(--body-bg);
+}
+.AurorumDocumentPreview-label {
+  display: grid;
+  flex: 1 1 120px;
+  min-width: 0;
+  color: var(--text-color);
+  overflow-wrap: anywhere;
+}
+.AurorumDocumentPreview-label small { color: var(--muted-color); }
+.Modal.AurorumDocumentPreview-modal { width: calc(100% - 34px); max-width: 1440px; margin: 18px auto; }
+.AurorumDocumentPreview-modal .Modal-header { padding-inline: 44px; overflow-wrap: anywhere; }
+.AurorumDocumentPreview-modal .Modal-close { z-index: 2; }
+.AurorumDocumentPreview-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 14px; }
+.AurorumDocumentPreview-reader iframe { display: block; width: 100%; height: 72vh; height: 72dvh; border: 0; background: var(--control-bg); }
+@media (max-width: 767px) {
+  .Modal.AurorumDocumentPreview-modal { width: 100%; margin: 0; }
+}
