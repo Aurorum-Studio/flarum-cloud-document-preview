@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google เอกสาร ชีต สไลด์ และไดรฟ์"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "ชื่อโฮสต์ Nextcloud"
+    nextcloud_help: "ป้อนชื่อโฮสต์ของเซิร์ฟเวอร์ Nextcloud ที่อนุญาตให้แสดงตัวอย่างไฟล์ โดยคั่นด้วยเครื่องหมายจุลภาค เว้นช่องนี้ว่างไว้เพื่อปิดการแสดงตัวอย่างของ Nextcloud"
+  forum:
+    preview: "ดูตัวอย่าง"
+    preview_named: "ดูตัวอย่าง {document}"
+    open_original: "เปิดไฟล์ต้นฉบับ"
+    google_docs: "Google เอกสาร"
+    google_sheets: "Google ชีต"
+    google_slides: "Google สไลด์"
+    google_drive: "Google ไดรฟ์"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

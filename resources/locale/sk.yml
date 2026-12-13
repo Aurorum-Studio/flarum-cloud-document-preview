@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Dokumenty, Tabuľky, Prezentácie a Disk Google"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Názvy hostiteľov Nextcloud"
+    nextcloud_help: "Zadajte názvy hostiteľov serverov Nextcloud, pre ktoré chcete povoliť náhľady. Oddeľte ich čiarkami. Ak chcete náhľady Nextcloud vypnúť, nechajte pole prázdne."
+  forum:
+    preview: "Náhľad"
+    preview_named: "Zobraziť náhľad súboru {document}"
+    open_original: "Otvoriť originál"
+    google_docs: "Dokumenty Google"
+    google_sheets: "Tabuľky Google"
+    google_slides: "Prezentácie Google"
+    google_drive: "Disk Google"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

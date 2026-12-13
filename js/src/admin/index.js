@@ -1,8 +1,9 @@
 import app from 'flarum/admin/app';
 import Extend from 'flarum/common/extenders';
+import translate from '../common/translate';
 
 const prefix = 'aurorum-document-preview.';
-const t = (key) => app.translator.trans(prefix + 'admin.' + key);
+const t = (key) => translate(app, 'admin', key);
 const settings = new Extend.Admin();
 
 for (const provider of ['google', 'onedrive', 'sharepoint']) {

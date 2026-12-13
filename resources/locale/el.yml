@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Έγγραφα, Υπολογιστικά φύλλα, Παρουσιάσεις και Drive της Google"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Ονόματα κεντρικών υπολογιστών Nextcloud"
+    nextcloud_help: "Εισαγάγετε τα ονόματα κεντρικών υπολογιστών των διακομιστών Nextcloud για τους οποίους επιτρέπεται η προεπισκόπηση, χωρισμένα με κόμματα. Αφήστε το πεδίο κενό για να απενεργοποιήσετε τις προεπισκοπήσεις του Nextcloud."
+  forum:
+    preview: "Προεπισκόπηση"
+    preview_named: "Προεπισκόπηση του αρχείου {document}"
+    open_original: "Άνοιγμα πρωτοτύπου"
+    google_docs: "Έγγραφα Google"
+    google_sheets: "Υπολογιστικά φύλλα Google"
+    google_slides: "Παρουσιάσεις Google"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

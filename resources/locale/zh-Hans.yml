@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google 文档、表格、幻灯片和云端硬盘"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud 主机名"
+    nextcloud_help: "输入允许预览的 Nextcloud 服务器主机名，用逗号分隔。留空则禁用 Nextcloud 预览。"
+  forum:
+    preview: "预览"
+    preview_named: "预览 {document}"
+    open_original: "打开原文"
+    google_docs: "Google 文档"
+    google_sheets: "Google 表格"
+    google_slides: "Google 幻灯片"
+    google_drive: "Google 云端硬盘"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

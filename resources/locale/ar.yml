@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "مستندات Google وجداول البيانات والعروض التقديمية وDrive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "أسماء مضيفي Nextcloud"
+    nextcloud_help: "أدخل أسماء مضيفي خوادم Nextcloud المسموح بمعاينة ملفاتها، وافصل بينها بفواصل. اترك الحقل فارغًا لتعطيل معاينات Nextcloud."
+  forum:
+    preview: "معاينة"
+    preview_named: "معاينة {document}"
+    open_original: "فتح الملف الأصلي"
+    google_docs: "مستندات Google"
+    google_sheets: "جداول بيانات Google"
+    google_slides: "العروض التقديمية من Google"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google документи, табеле, презентације и диск"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Називи хостова за Nextcloud"
+    nextcloud_help: "Унесите називе хостова Nextcloud сервера за које желите да омогућите преглед, одвојене зарезима. Оставите поље празно да бисте искључили прегледе датотека са Nextcloud-а."
+  forum:
+    preview: "Преглед"
+    preview_named: "Прикажи преглед датотеке {document}"
+    open_original: "Отвори оригинал"
+    google_docs: "Google документи"
+    google_sheets: "Google табеле"
+    google_slides: "Google презентације"
+    google_drive: "Google диск"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

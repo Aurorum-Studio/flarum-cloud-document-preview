@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Sheets, Slides और Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud होस्टनाम"
+    nextcloud_help: "जिन Nextcloud सर्वरों की फ़ाइलों का पूर्वावलोकन दिखाना है, उनके होस्टनाम कॉमा से अलग करके दर्ज करें। Nextcloud के पूर्वावलोकन बंद करने के लिए इस फ़ील्ड को खाली छोड़ें।"
+  forum:
+    preview: "पूर्वावलोकन"
+    preview_named: "{document} का पूर्वावलोकन देखें"
+    open_original: "मूल फ़ाइल खोलें"
+    google_docs: "Google Docs"
+    google_sheets: "Google Sheets"
+    google_slides: "Google Slides"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Dokümanlar, E-Tablolar, Slaytlar ve Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud ana makine adları"
+    nextcloud_help: "Dosya önizlemelerine izin verilecek Nextcloud sunucularının ana makine adlarını virgülle ayırarak girin. Nextcloud önizlemelerini devre dışı bırakmak için alanı boş bırakın."
+  forum:
+    preview: "Önizle"
+    preview_named: "{document} dosyasını önizle"
+    open_original: "Orijinali aç"
+    google_docs: "Google Dokümanlar"
+    google_sheets: "Google E-Tablolar"
+    google_slides: "Google Slaytlar"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

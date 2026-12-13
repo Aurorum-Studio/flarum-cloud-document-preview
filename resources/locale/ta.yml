@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Sheets, Slides மற்றும் Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud ஹோஸ்ட் பெயர்கள்"
+    nextcloud_help: "கோப்புகளின் முன்னோட்டத்தைக் காட்ட அனுமதிக்க வேண்டிய Nextcloud சேவையகங்களின் ஹோஸ்ட் பெயர்களைக் காற்புள்ளிகளால் பிரித்து உள்ளிடவும். Nextcloud முன்னோட்டங்களை முடக்க, இந்தப் புலத்தைக் காலியாக விடவும்."
+  forum:
+    preview: "முன்னோட்டம்"
+    preview_named: "{document} கோப்பின் முன்னோட்டம்"
+    open_original: "அசல் கோப்பைத் திற"
+    google_docs: "Google Docs"
+    google_sheets: "Google Sheets"
+    google_slides: "Google Slides"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

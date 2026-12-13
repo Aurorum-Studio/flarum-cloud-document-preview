@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Sheets, Slides et Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Noms d’hôte Nextcloud"
+    nextcloud_help: "Saisissez les noms d’hôte des serveurs Nextcloud dont vous souhaitez autoriser l’aperçu, séparés par des virgules. Laissez ce champ vide pour désactiver les aperçus Nextcloud."
+  forum:
+    preview: "Aperçu"
+    preview_named: "Afficher un aperçu de {document}"
+    open_original: "Ouvrir l’original"
+    google_docs: "Google Docs"
+    google_sheets: "Google Sheets"
+    google_slides: "Google Slides"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

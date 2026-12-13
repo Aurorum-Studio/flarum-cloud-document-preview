@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "سندنگار، کاربرگ‌نگار، اسلایدنگار و درایو Google"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "نام میزبان‌های Nextcloud"
+    nextcloud_help: "نام میزبان سرورهای Nextcloud را که پیش‌نمایش فایل‌هایشان مجاز است، با ویرگول از هم جدا کنید. برای غیرفعال کردن پیش‌نمایش‌های Nextcloud، این فیلد را خالی بگذارید."
+  forum:
+    preview: "پیش‌نمایش"
+    preview_named: "پیش‌نمایش {document}"
+    open_original: "باز کردن فایل اصلی"
+    google_docs: "سندنگار Google"
+    google_sheets: "کاربرگ‌نگار Google"
+    google_slides: "اسلایدنگار Google"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

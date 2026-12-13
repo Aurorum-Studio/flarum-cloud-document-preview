@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Sheets, Slides ja Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloudin palvelinnimet"
+    nextcloud_help: "Anna niiden Nextcloud-palvelinten nimet, joiden tiedostoja saa esikatsella. Erota nimet pilkuilla. Voit poistaa Nextcloud-esikatselut käytöstä jättämällä kentän tyhjäksi."
+  forum:
+    preview: "Esikatsele"
+    preview_named: "Esikatsele tiedostoa {document}"
+    open_original: "Avaa alkuperäinen"
+    google_docs: "Google Docs"
+    google_sheets: "Google Sheets"
+    google_slides: "Google Slides"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

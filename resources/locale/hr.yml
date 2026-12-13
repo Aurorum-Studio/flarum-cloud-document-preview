@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Dokumenti, Tablice, Prezentacije i Disk"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nazivi računala za Nextcloud"
+    nextcloud_help: "Unesite nazive računala Nextcloud poslužitelja za koje želite omogućiti pretpregled, odvojene zarezima. Ostavite polje prazno da biste onemogućili pretpreglede s Nextclouda."
+  forum:
+    preview: "Pretpregled"
+    preview_named: "Prikaži pretpregled datoteke {document}"
+    open_original: "Otvori izvornik"
+    google_docs: "Google Dokumenti"
+    google_sheets: "Google Tablice"
+    google_slides: "Google Prezentacije"
+    google_drive: "Google Disk"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

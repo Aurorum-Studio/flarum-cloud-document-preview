@@ -1,6 +1,6 @@
 {
   "name": "aurorum/document-preview",
-  "description": "Preview shared document links in Flarum posts and Aurorum Teams messages.",
+  "description": "Preview shared document links in Flarum discussions and replies.",
   "type": "flarum-extension",
   "license": "MIT",
   "require": {

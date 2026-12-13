@@ -1,10 +1,10 @@
 import app from 'flarum/forum/app';
 import Modal from 'flarum/common/components/Modal';
-import extractText from 'flarum/common/utils/extractText';
+import translate from '../common/translate';
 import { documentPreview } from './providers';
 
 const messageBodies = '.CommentPost:not(.editing) .Post-body, .CedarSoup-messageBody';
-const t = (key, params) => app.translator.trans('aurorum-document-preview.forum.' + key, params);
+const t = (key, params) => translate(app, 'forum', key, params);
 
 class DocumentPreviewModal extends Modal {
   className() { return 'AurorumDocumentPreview-modal Modal--large'; }
@@ -38,7 +38,7 @@ function aloneOnLine(link, direction) {
 
 function makeCard(link, file) {
   const label = link.textContent.trim();
-  const title = !label || /^(?:https?:\/\/|www\.)/i.test(label) ? file.provider : label;
+  const title = !label || /^(?:https?:\/\/|www\.)/i.test(label) ? t(file.provider) : label;
   const card = document.createElement('span');
   card.className = 'AurorumDocumentPreview-card';
 
@@ -53,8 +53,8 @@ function makeCard(link, file) {
   const preview = document.createElement('button');
   preview.type = 'button';
   preview.className = 'Button';
-  preview.textContent = extractText(t('preview'));
-  preview.setAttribute('aria-label', extractText(t('preview_named', { document: title })));
+  preview.textContent = t('preview');
+  preview.setAttribute('aria-label', t('preview_named', { document: title }));
   preview.addEventListener('click', () => app.modal.show(DocumentPreviewModal, { file, title, trigger: preview }));
 
   const original = document.createElement('a');
@@ -62,7 +62,7 @@ function makeCard(link, file) {
   original.href = file.original;
   original.target = '_blank';
   original.rel = 'noopener noreferrer';
-  original.textContent = extractText(t('open_original'));
+  original.textContent = t('open_original');
 
   card.append(details, preview, original);
   return card;

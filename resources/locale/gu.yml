@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google ડૉક્સ, શીટ્સ, સ્લાઇડ્સ અને ડ્રાઇવ"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud હોસ્ટનાં નામ"
+    nextcloud_help: "જે Nextcloud સર્વરની ફાઇલોનું પૂર્વાવલોકન બતાવવું હોય તેનાં હોસ્ટનાં નામ અલ્પવિરામથી અલગ કરીને દાખલ કરો. Nextcloud પૂર્વાવલોકન બંધ રાખવા માટે આ ફીલ્ડ ખાલી રાખો."
+  forum:
+    preview: "પૂર્વાવલોકન"
+    preview_named: "{document}નું પૂર્વાવલોકન જુઓ"
+    open_original: "મૂળ ફાઇલ ખોલો"
+    google_docs: "Google ડૉક્સ"
+    google_sheets: "Google શીટ્સ"
+    google_slides: "Google સ્લાઇડ્સ"
+    google_drive: "Google ડ્રાઇવ"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Dokumentumok, Táblázatok, Diák és Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud-kiszolgálók gépnevei"
+    nextcloud_help: "Add meg vesszővel elválasztva azoknak a Nextcloud-kiszolgálóknak a gépnevét, amelyek fájljaihoz előnézetet szeretnél engedélyezni. Hagyd üresen a mezőt a Nextcloud-előnézetek letiltásához."
+  forum:
+    preview: "Előnézet"
+    preview_named: "A(z) {document} előnézete"
+    open_original: "Eredeti megnyitása"
+    google_docs: "Google Dokumentumok"
+    google_sheets: "Google Táblázatok"
+    google_slides: "Google Diák"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

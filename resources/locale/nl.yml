@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Documenten, Spreadsheets, Presentaties en Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud-hostnamen"
+    nextcloud_help: "Voer de hostnamen in van de Nextcloud-servers waarvoor je voorbeelden wilt toestaan. Scheid ze met komma’s. Laat dit veld leeg om Nextcloud-voorbeelden uit te schakelen."
+  forum:
+    preview: "Voorbeeld"
+    preview_named: "Voorbeeld van {document} bekijken"
+    open_original: "Origineel openen"
+    google_docs: "Google Documenten"
+    google_sheets: "Google Spreadsheets"
+    google_slides: "Google Presentaties"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

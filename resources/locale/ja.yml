@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google ドキュメント、スプレッドシート、スライド、ドライブ"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud のホスト名"
+    nextcloud_help: "プレビューを許可する Nextcloud サーバーのホスト名を、カンマ区切りで入力してください。空欄にすると Nextcloud のプレビューは無効になります。"
+  forum:
+    preview: "プレビュー"
+    preview_named: "{document} をプレビュー"
+    open_original: "元のファイルを開く"
+    google_docs: "Google ドキュメント"
+    google_sheets: "Google スプレッドシート"
+    google_slides: "Google スライド"
+    google_drive: "Google ドライブ"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

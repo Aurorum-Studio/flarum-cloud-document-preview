@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Dokumenty, Arkusze, Prezentacje i Dysk Google"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nazwy hostów Nextcloud"
+    nextcloud_help: "Wpisz nazwy hostów serwerów Nextcloud, z których chcesz zezwolić na podgląd plików, oddzielając je przecinkami. Pozostaw to pole puste, aby wyłączyć podglądy Nextcloud."
+  forum:
+    preview: "Podgląd"
+    preview_named: "Wyświetl podgląd pliku {document}"
+    open_original: "Otwórz oryginał"
+    google_docs: "Dokumenty Google"
+    google_sheets: "Arkusze Google"
+    google_slides: "Prezentacje Google"
+    google_drive: "Dysk Google"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Sheets, Slides dan Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nama hos Nextcloud"
+    nextcloud_help: "Masukkan nama hos pelayan Nextcloud yang dibenarkan memaparkan pratonton, dipisahkan dengan koma. Biarkan medan ini kosong untuk mematikan pratonton Nextcloud."
+  forum:
+    preview: "Pratonton"
+    preview_named: "Pratonton {document}"
+    open_original: "Buka fail asal"
+    google_docs: "Google Docs"
+    google_sheets: "Google Sheets"
+    google_slides: "Google Slides"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

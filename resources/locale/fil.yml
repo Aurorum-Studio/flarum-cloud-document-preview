@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Sheets, Slides at Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Mga hostname ng Nextcloud"
+    nextcloud_help: "Ilagay ang mga hostname ng mga server ng Nextcloud na gusto mong payagang magpakita ng preview. Paghiwalayin ang mga ito gamit ang kuwit. Iwang blangko ang field para i-disable ang mga preview ng Nextcloud."
+  forum:
+    preview: "I-preview"
+    preview_named: "I-preview ang {document}"
+    open_original: "Buksan ang orihinal"
+    google_docs: "Google Docs"
+    google_sheets: "Google Sheets"
+    google_slides: "Google Slides"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

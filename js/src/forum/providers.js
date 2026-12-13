@@ -23,18 +23,18 @@ export function documentPreview(href, enabled, ownOrigin) {
     } else {
       return null;
     }
-    provider = { document: 'Google Docs', spreadsheets: 'Google Sheets', presentation: 'Google Slides' }[(doc || published)[1]];
+    provider = { document: 'google_docs', spreadsheets: 'google_sheets', presentation: 'google_slides' }[(doc || published)[1]];
   } else if (host === 'drive.google.com' && enabled.google) {
     const file = path.match(/^\/file\/d\/([\w-]+)(?:\/(?:view|preview))?\/?$/);
     if (!file) return null;
     preview.pathname = '/file/d/' + file[1] + '/preview';
-    provider = 'Google Drive';
+    provider = 'google_drive';
   } else if (host === 'onedrive.live.com' && enabled.onedrive && /^\/embed\/?$/.test(path)) {
-    provider = 'OneDrive';
+    provider = 'onedrive';
   } else if (host.endsWith('.sharepoint.com') && enabled.sharepoint && original.searchParams.get('action') === 'embedview') {
-    provider = 'SharePoint';
+    provider = 'sharepoint';
   } else if (enabled.nextcloud.has(host) && /\/s\/[a-zA-Z0-9]{8,}\/?$/.test(path)) {
-    provider = 'Nextcloud';
+    provider = 'nextcloud';
     sandbox = 'allow-scripts';
   } else {
     return null;

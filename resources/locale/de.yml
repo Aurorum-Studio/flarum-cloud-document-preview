@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Tabellen, Präsentationen und Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud-Hostnamen"
+    nextcloud_help: "Gib die Hostnamen der Nextcloud-Server ein, deren Dateien in der Vorschau angezeigt werden dürfen. Trenne die Einträge durch Kommas. Lass das Feld leer, um Nextcloud-Vorschauen zu deaktivieren."
+  forum:
+    preview: "Vorschau"
+    preview_named: "Vorschau für {document}"
+    open_original: "Original öffnen"
+    google_docs: "Google Docs"
+    google_sheets: "Google Tabellen"
+    google_slides: "Google Präsentationen"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

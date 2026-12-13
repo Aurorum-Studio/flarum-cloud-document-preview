@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Tài liệu, Trang tính, Trang trình bày và Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Tên máy chủ Nextcloud"
+    nextcloud_help: "Nhập tên máy chủ của các máy chủ Nextcloud được phép hiển thị bản xem trước, phân cách bằng dấu phẩy. Để trống trường này để tắt tính năng xem trước của Nextcloud."
+  forum:
+    preview: "Xem trước"
+    preview_named: "Xem trước {document}"
+    open_original: "Mở bản gốc"
+    google_docs: "Google Tài liệu"
+    google_sheets: "Google Trang tính"
+    google_slides: "Google Trang trình bày"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

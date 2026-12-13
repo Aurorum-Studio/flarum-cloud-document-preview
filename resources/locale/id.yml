@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Dokumen, Spreadsheet, Slide, dan Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nama host Nextcloud"
+    nextcloud_help: "Masukkan nama host server Nextcloud yang filenya boleh ditampilkan dalam pratinjau, dipisahkan dengan koma. Kosongkan kolom ini untuk menonaktifkan pratinjau Nextcloud."
+  forum:
+    preview: "Pratinjau"
+    preview_named: "Pratinjau {document}"
+    open_original: "Buka file asli"
+    google_docs: "Google Dokumen"
+    google_sheets: "Google Spreadsheet"
+    google_slides: "Google Slide"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

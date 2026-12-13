@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Documenti, Fogli, Presentazioni e Drive di Google"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nomi host di Nextcloud"
+    nextcloud_help: "Inserisci i nomi host dei server Nextcloud per i quali vuoi abilitare le anteprime, separati da virgole. Lascia il campo vuoto per disattivare le anteprime di Nextcloud."
+  forum:
+    preview: "Anteprima"
+    preview_named: "Mostra l’anteprima di {document}"
+    open_original: "Apri originale"
+    google_docs: "Documenti Google"
+    google_sheets: "Fogli Google"
+    google_slides: "Presentazioni Google"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

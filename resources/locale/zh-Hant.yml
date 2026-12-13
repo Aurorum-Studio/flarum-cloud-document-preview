@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google 文件、試算表、簡報和雲端硬碟"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud 主機名稱"
+    nextcloud_help: "輸入允許預覽的 Nextcloud 伺服器主機名稱，以逗號分隔。留空即可停用 Nextcloud 預覽。"
+  forum:
+    preview: "預覽"
+    preview_named: "預覽 {document}"
+    open_original: "開啟原始文件"
+    google_docs: "Google 文件"
+    google_sheets: "Google 試算表"
+    google_slides: "Google 簡報"
+    google_drive: "Google 雲端硬碟"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

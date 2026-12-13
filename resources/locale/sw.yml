@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Sheets, Slides na Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Majina ya wenyeji wa Nextcloud"
+    nextcloud_help: "Weka majina ya wenyeji wa seva za Nextcloud ambazo faili zake zinaweza kuonyeshwa kabla ya kufunguliwa. Tenganisha majina kwa koma. Acha sehemu hii wazi ili kuzima maonyesho ya awali ya faili za Nextcloud."
+  forum:
+    preview: "Onyesho la awali"
+    preview_named: "Tazama onyesho la awali la {document}"
+    open_original: "Fungua faili asili"
+    google_docs: "Google Docs"
+    google_sheets: "Google Sheets"
+    google_slides: "Google Slides"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

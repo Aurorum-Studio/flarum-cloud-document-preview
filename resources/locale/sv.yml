@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Dokument, Kalkylark, Presentationer och Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Värdnamn för Nextcloud"
+    nextcloud_help: "Ange värdnamnen för de Nextcloud-servrar vars filer får förhandsvisas, separerade med kommatecken. Lämna fältet tomt för att inaktivera förhandsvisning från Nextcloud."
+  forum:
+    preview: "Förhandsvisa"
+    preview_named: "Förhandsvisa {document}"
+    open_original: "Öppna originalet"
+    google_docs: "Google Dokument"
+    google_sheets: "Google Kalkylark"
+    google_slides: "Google Presentationer"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

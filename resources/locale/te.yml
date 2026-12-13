@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Sheets, Slides మరియు Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud హోస్ట్ పేర్లు"
+    nextcloud_help: "ఫైల్‌ల ప్రివ్యూలను అనుమతించాల్సిన Nextcloud సర్వర్‌ల హోస్ట్ పేర్లను కామాలతో వేరు చేసి నమోదు చేయండి. Nextcloud ప్రివ్యూలను నిలిపివేయడానికి ఈ ఫీల్డ్‌ను ఖాళీగా ఉంచండి."
+  forum:
+    preview: "ప్రివ్యూ"
+    preview_named: "{document} ప్రివ్యూ చూడండి"
+    open_original: "అసలు ఫైల్‌ను తెరవండి"
+    google_docs: "Google Docs"
+    google_sheets: "Google Sheets"
+    google_slides: "Google Slides"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

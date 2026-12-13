@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google ডক্স, শিট, স্লাইড ও ড্রাইভ"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nextcloud হোস্টনাম"
+    nextcloud_help: "যেসব Nextcloud সার্ভারের ফাইলের প্রিভিউ দেখাতে চান, সেগুলোর হোস্টনাম কমা দিয়ে আলাদা করে লিখুন। Nextcloud প্রিভিউ বন্ধ রাখতে ঘরটি ফাঁকা রাখুন।"
+  forum:
+    preview: "প্রিভিউ"
+    preview_named: "{document} প্রিভিউ দেখুন"
+    open_original: "মূল ফাইল খুলুন"
+    google_docs: "Google ডক্স"
+    google_sheets: "Google শিট"
+    google_slides: "Google স্লাইড"
+    google_drive: "Google ড্রাইভ"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

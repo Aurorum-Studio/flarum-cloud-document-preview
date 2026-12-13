@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Docs, Sheets, Slides og Drev"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Værtsnavne for Nextcloud"
+    nextcloud_help: "Angiv værtsnavnene på de Nextcloud-servere, hvis filer må forhåndsvises, adskilt med kommaer. Lad feltet stå tomt for at deaktivere forhåndsvisninger fra Nextcloud."
+  forum:
+    preview: "Forhåndsvis"
+    preview_named: "Forhåndsvis {document}"
+    open_original: "Åbn originalen"
+    google_docs: "Google Docs"
+    google_sheets: "Google Sheets"
+    google_slides: "Google Slides"
+    google_drive: "Google Drev"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

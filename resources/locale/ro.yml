@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Documente, Foi de calcul, Prezentări și Drive de la Google"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Nume de gazdă Nextcloud"
+    nextcloud_help: "Introdu numele de gazdă ale serverelor Nextcloud ale căror fișiere pot fi previzualizate, separate prin virgule. Lasă câmpul necompletat pentru a dezactiva previzualizările Nextcloud."
+  forum:
+    preview: "Previzualizare"
+    preview_named: "Previzualizează {document}"
+    open_original: "Deschide originalul"
+    google_docs: "Documente Google"
+    google_sheets: "Foi de calcul Google"
+    google_slides: "Prezentări Google"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

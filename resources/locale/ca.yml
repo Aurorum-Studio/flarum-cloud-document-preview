@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Documents, Fulls de càlcul, Presentacions i Drive de Google"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Noms d’amfitrió de Nextcloud"
+    nextcloud_help: "Introduïu els noms d’amfitrió dels servidors Nextcloud dels quals voleu permetre la previsualització, separats per comes. Deixeu el camp buit per desactivar les previsualitzacions de Nextcloud."
+  forum:
+    preview: "Previsualitza"
+    preview_named: "Previsualitza {document}"
+    open_original: "Obre l’original"
+    google_docs: "Documents de Google"
+    google_sheets: "Fulls de càlcul de Google"
+    google_slides: "Presentacions de Google"
+    google_drive: "Google Drive"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"

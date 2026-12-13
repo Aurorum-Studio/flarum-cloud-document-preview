@@ -1,0 +1,18 @@
+aurorum-document-preview:
+  admin:
+    google: "Google Документы, Таблицы, Презентации и Диск"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud_hosts: "Имена хостов Nextcloud"
+    nextcloud_help: "Введите через запятую имена хостов серверов Nextcloud, для которых нужно разрешить предпросмотр файлов. Чтобы отключить предпросмотр файлов Nextcloud, оставьте поле пустым."
+  forum:
+    preview: "Предпросмотр"
+    preview_named: "Предпросмотр файла {document}"
+    open_original: "Открыть оригинал"
+    google_docs: "Google Документы"
+    google_sheets: "Google Таблицы"
+    google_slides: "Google Презентации"
+    google_drive: "Google Диск"
+    onedrive: "OneDrive"
+    sharepoint: "SharePoint"
+    nextcloud: "Nextcloud"
