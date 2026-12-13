@@ -1,44 +1,35 @@
-# Document Preview for Flarum
+# Cloud Document Preview for Flarum
 
-Display standalone document links as cards in Flarum discussions and replies.
+Turn cloud document links in Flarum posts and replies into cards. Readers can preview a document without leaving the discussion or open it on the original site.
 
-A link on its own line qualifies for a card when its provider is enabled and the extension recognizes its URL. Links inside sentences stay inline. Choose **Preview** to load the external viewer, or **Open original** to visit the document. The viewer uses the sharing permissions of the original document.
+## Install
+
+Requires Flarum 2.0.2 or later in the 2.x series and PHP 8.3 or later.
+
+Run this command from your Flarum directory.
+
+```sh
+composer require aurorum/flarum-cloud-document-preview
+```
+
+You can also install `aurorum/flarum-cloud-document-preview` through Flarum's Extension Manager. Enable **Cloud Document Preview** in the admin panel after installing it.
+
+## Use
+
+1. Paste a supported link on its own line in a post or reply. To name the card, put a Markdown link such as `[Meeting notes](https://docs.google.com/document/d/FILE_ID/edit)` on its own line.
+2. Select **Preview** to view the document in the discussion, or **Open original** to visit the source. The provider's sharing permissions still apply.
 
 ## Supported links
 
-| Provider | Preview URLs |
+| Provider | Links |
 | --- | --- |
-| Google Docs, Sheets, Slides and Drive | Document share links, published document links and direct Drive file links |
-| OneDrive | Official personal OneDrive embed links |
-| SharePoint | Links that include `action=embedview` |
-| Nextcloud | Public share URLs on hosts listed by the administrator |
+| Google Docs, Sheets, Slides and Drive | Shared documents, published documents and direct Drive file links |
+| OneDrive | Personal OneDrive embed links |
+| SharePoint | Links with `action=embedview` |
+| Nextcloud | Public share links on configured hosts |
 
-Some providers require a sign-in or block embedding. The preview dialog includes **Open original** for those cases.
+Google, OneDrive and SharePoint are enabled by default. To enable Nextcloud previews, enter the server hostnames in **Nextcloud hosts** in the extension's settings, separated by commas.
 
-## Languages
+MIT License. See the [maintenance guide](AI-README.md) for development and local testing.
 
-The card, preview dialog and admin settings follow the active Flarum language. Enable the corresponding Flarum language pack to make that language available on your site. The extension includes 47 locale variants:
-
-`ar`, `bg`, `bn`, `ca`, `cs`, `da`, `de`, `el`, `en`, `es`, `fa`, `fi`, `fil`, `fr`, `gu`, `he`, `hi`, `hr`, `hu`, `id`, `it`, `ja`, `ko`, `mr`, `ms`, `nb`, `nl`, `pa`, `pl`, `pt`, `pt-BR`, `ro`, `ru`, `sk`, `sr`, `sr-Latn`, `sv`, `sw`, `ta`, `te`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-Hans`, `zh-Hant`.
-
-## Local installation
-
-Requires Flarum 2.0.2 or newer in the 2.x series and PHP 8.3 or newer. The ZIP includes the compiled JavaScript.
-
-Add the extracted directory to the Flarum site's Composer repositories and install the development version:
-
-```sh
-composer config repositories.document-preview path /path/to/aurorum-document-preview
-composer require aurorum/document-preview:@dev
-php flarum cache:clear
-```
-
-Enable **Document Preview** in the admin panel. Provider switches and the Nextcloud host list are in the extension's settings. Google, OneDrive and SharePoint are enabled by default. Enter exact Nextcloud hostnames separated by commas, such as `cloud.example.org`.
-
-For an existing path-repository installation, extract the new release over the same source directory. If Composer copied the extension into `vendor`, run `composer reinstall aurorum/document-preview` to refresh that copy. Run `php flarum cache:clear` and reload the page.
-
-## Development
-
-Run `npm ci` and `npm run build` inside `js`. The extension operates on links that Flarum has already rendered, so older posts can show cards without being edited.
-
-MIT License.
+This extension includes AI-generated code.

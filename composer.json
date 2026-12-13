@@ -1,5 +1,5 @@
 {
-  "name": "aurorum/document-preview",
+  "name": "aurorum/flarum-cloud-document-preview",
   "description": "Preview shared document links in Flarum discussions and replies.",
   "type": "flarum-extension",
   "license": "MIT",
@@ -9,7 +9,7 @@
   },
   "extra": {
     "flarum-extension": {
-      "title": "Document Preview",
+      "title": "Cloud Document Preview",
       "icon": {
         "name": "fas fa-file-alt",
         "backgroundColor": "#283f39",

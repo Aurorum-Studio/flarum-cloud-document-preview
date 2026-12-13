@@ -1,5 +1,5 @@
 {
-  "name": "@aurorum/document-preview",
+  "name": "@aurorum/flarum-cloud-document-preview",
   "version": "0.1.2",
   "private": true,
   "scripts": {
