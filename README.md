@@ -21,8 +21,8 @@ You can also install `aurorum/flarum-cloud-document-preview` through Flarum's Ex
 ## Demo:
 More images/live demo coming soon! Here are some screenshots of what you can expect:
 
-<img width="500" alt="图片" src="https://github.com/user-attachments/assets/be99bfd9-987e-48a0-906f-4f122efde752" />
-<img width="500" alt="图片" src="https://github.com/user-attachments/assets/57489b5b-0615-481b-a14a-2d0b5c73b307" />
+<img width="300" alt="图片" src="https://github.com/user-attachments/assets/be99bfd9-987e-48a0-906f-4f122efde752" />
+<img width="300" alt="图片" src="https://github.com/user-attachments/assets/57489b5b-0615-481b-a14a-2d0b5c73b307" />
 
 ## Supported links
 
